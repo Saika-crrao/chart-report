@@ -1,0 +1,6 @@
+Method:
+1. Open the assigned chart page in a browser.
+2. Click each date button (D01 to D12) under the chart.
+3. Read the exact whole-dollar value shown in the box next to the button.
+4. Cross-check each value against the chart's shape (axis 0k to 100k).
+5. Write the values into report.json as {"assignment": ID, "values": {"D01": int, ...}}.
